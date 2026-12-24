@@ -1,0 +1,4 @@
+# This repository tracks documentation only: APKs and checksums are attached to releases.
+*
+!.gitignore
+!README.md
