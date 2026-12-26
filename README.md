@@ -11,6 +11,6 @@ Each entry on the [Releases](../../releases) page holds:
 - the signed APK
 - its SHA-256 checksum
 
-The installed app updates itself from these releases.
+Install each version by hand from these releases.
 
 This repository holds releases only. There are no releases yet.
